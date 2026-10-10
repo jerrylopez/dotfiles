@@ -7,10 +7,12 @@
 tap 'jondot/tap'
 
 brew 'ack'
+brew 'cloudflared'
 brew 'gcc'
 brew 'git'
 brew 'grc'
 brew 'gh'
+brew 'herdr'
 # imagemagick and jp2a are here for spaceman-diff, which renders image diffs
 # as ASCII; they travel together or not at all.
 brew 'imagemagick'
@@ -33,6 +35,7 @@ brew 'readline'
 brew 'pv'
 brew 'roundup'
 brew 'spaceman-diff'
+brew 'tailscale'
 brew 'wget'
 brew 'zsh'
 brew 'zsh-completions'
