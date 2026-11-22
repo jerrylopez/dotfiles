@@ -2,3 +2,7 @@
 	path = dotbot
 	url = https://github.com/anishathalye/dotbot
 	ignore = dirty
+[submodule "skills"]
+	path = config/agents/skills
+	url = git@github.com:jerrylopez/skills.git
+	branch = main

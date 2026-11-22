@@ -37,6 +37,7 @@ config/
   shell/                        aliases, exports, functions
   zsh/                          zshrc and core zsh config
   bin/                          personal scripts, on PATH
+  agents/skills/                submodule: github.com/jerrylopez/skills
   git/ claude/ agents/ composer/ herdr/ warden/
 script/                         bootstrap, install, update, defaults
 install.conf.yaml               every symlink

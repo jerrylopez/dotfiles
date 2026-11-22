@@ -17,14 +17,13 @@
       path: config/nvim
       create: true
     ~/.claude/settings.json: config/claude/settings.json
-    ~/.claude/skills: config/agents/skills
+    # The skills live in their own repo, checked out here as a submodule; the
+    # skills themselves sit one level down, in its skills/ directory.
+    ~/.claude/skills: config/agents/skills/skills
     # ~/.agents does not exist on a fresh machine the way ~/.claude does, so
-    # these two ask dotbot to make the parent directory first.
+    # this asks dotbot to make the parent directory first.
     ~/.agents/skills:
-      path: config/agents/skills
-      create: true
-    ~/.agents/.skill-lock.json:
-      path: config/agents/.skill-lock.json
+      path: config/agents/skills/skills
       create: true
     ~/Library/Application Support/Code/User/settings.json: config/vscode/settings.json
     ~/Library/Application Support/Code/User/keybindings.json: config/vscode/keybindings.json
