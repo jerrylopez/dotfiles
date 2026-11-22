@@ -34,8 +34,7 @@ brew 'pv'
 brew 'roundup'
 brew 'spaceman-diff'
 brew 'tailscale'
-# The VPS runs the Warden environments day to day; this copy is for the
-# occasional deploy run from the Mac. Mutagen is what it syncs code with.
+# Mutagen is what Warden syncs code with.
 brew 'wardenenv/warden/warden'
 brew 'wget'
 brew 'youtube-dl'

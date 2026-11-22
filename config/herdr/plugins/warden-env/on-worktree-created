@@ -7,14 +7,11 @@ set -uo pipefail
 
 log() { >&2 echo "[warden-env] $*"; }
 
-# The herdr server is daemonised with the default system PATH — no
-# /opt/warden/bin, no Homebrew — and inherits nothing from the shell, so
-# neither warden nor jq is on it. herdr has no setting for a plugin's
-# environment, so the path is rebuilt here instead. Each candidate is a
-# directory one of these tools installs into on a machine this runs on.
+# The herdr server is daemonised with the default system PATH — no Homebrew —
+# and inherits nothing from the shell, so neither warden nor jq is on it. herdr
+# has no setting for a plugin's environment, so the path is rebuilt here
+# instead. Each candidate is a directory one of these tools installs into.
 for dir in \
-  /opt/warden/bin \
-  /home/linuxbrew/.linuxbrew/bin \
   /opt/homebrew/bin \
   /usr/local/bin \
   "${HOME}/.warden/bin"

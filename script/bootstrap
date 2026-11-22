@@ -1,18 +1,26 @@
 #!/usr/bin/env bash
 #
-# Sets this machine up from scratch.
-#
-# Everything that differs between macOS and Linux lives in
-# script/bootstrap.<platform>; this file only decides which one to run and
-# then lays down the symlinks, which are shared.
+# Sets this machine up from scratch: Homebrew, the package list, the symlinks,
+# and the system defaults.
 
 set -e
 
 BASEDIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-PLATFORM="$("${BASEDIR}/script/lib/platform")"
+
+HOMEBREW_PREFIX="/opt/homebrew"
 
 cd "${BASEDIR}"
 
-"${BASEDIR}/script/bootstrap.${PLATFORM}"
+if ! command -v brew >/dev/null 2>&1; then
+    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+    # The installer does not touch the PATH of the shell that ran it, so
+    # without this the brew calls below would still not find it.
+    eval "$("${HOMEBREW_PREFIX}/bin/brew" shellenv)"
+fi
+
+brew bundle --file="${BASEDIR}/config/homebrew/Brewfile"
 
 "${BASEDIR}/script/install"
+
+"${BASEDIR}/script/defaults"

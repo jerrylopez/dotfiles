@@ -6,14 +6,11 @@
 
 - clean: ["~", "~/.cache"]
 
-# The links every machine wants. Anything whose target path or whose
-# application is OS-specific belongs in install.<platform>.conf.yaml instead.
 - link:
     ~/.gitconfig: config/git/gitconfig
     ~/.gitignore: config/git/gitignore
     ~/.zshrc: config/zsh/zshrc
     ~/.composer/composer.json: config/composer/composer.json
-    # Neovim reads ~/.config/nvim on macOS and Linux alike, so this is shared.
     # Linking the whole directory means the lockfile nvim rewrites on a plugin
     # update lands in this repo as a reviewable change.
     ~/.config/nvim:
@@ -29,6 +26,26 @@
     ~/.agents/.skill-lock.json:
       path: config/agents/.skill-lock.json
       create: true
+    ~/Library/Application Support/Code/User/settings.json: config/vscode/settings.json
+    ~/Library/Application Support/Code/User/keybindings.json: config/vscode/keybindings.json
+    ~/.config/ghostty/config:
+      path: config/ghostty/config
+      create: true
+    ~/.config/herdr/config.toml:
+      path: config/herdr/config.toml
+      create: true
+    # herdr's config names ~/worktrees literally, so that path has to lead to
+    # the case-sensitive volume $WORKTREES points at.
+    ~/worktrees: /Volumes/CaseSensitive/Worktrees
+    # Only the commands directory is linked, never ~/.warden itself: that
+    # holds the SSL private keys, the tunnel ssh_key and .installed, none of
+    # which belong in a public repo. Warden looks here for a global command
+    # before falling back to its built-ins.
+    ~/.warden/commands:
+      path: config/warden/commands
+      create: true
+    # Default; hyper+` repoints this to external.toml at runtime.
+    ~/.aerospace.toml: config/aerospace/laptop.toml
 
 - shell:
     - [git submodule update --init --recursive]
