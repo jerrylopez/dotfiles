@@ -60,3 +60,8 @@ run = ['move-node-to-workspace 3', 'layout h_tiles']
 [[on-window-detected]]
 if.app-id = 'com.mimestream.Mimestream'
 run = ['move-node-to-workspace 3', 'layout h_tiles']
+
+# Tuple's call windows float so they can sit over whatever is being shared.
+[[on-window-detected]]
+if.app-id = 'app.tuple.app'
+run = 'layout floating'
