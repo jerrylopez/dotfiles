@@ -11,11 +11,6 @@
     ~/.gitignore: config/git/gitignore
     ~/.zshrc: config/zsh/zshrc
     ~/.composer/composer.json: config/composer/composer.json
-    # Linking the whole directory means the lockfile nvim rewrites on a plugin
-    # update lands in this repo as a reviewable change.
-    ~/.config/nvim:
-      path: config/nvim
-      create: true
     ~/.claude/settings.json: config/claude/settings.json
     # The skills live in their own repo, checked out here as a submodule; the
     # skills themselves sit one level down, in its skills/ directory.

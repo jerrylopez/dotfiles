@@ -33,7 +33,6 @@ place, and applies the system defaults. It is idempotent — re-run it whenever.
 config/
   vscode/                       VS Code settings and keybindings
   homebrew/                     Brewfile
-  nvim/                         LazyVim; lazy-lock.json is committed
   shell/                        aliases, exports, functions
   zsh/                          zshrc and core zsh config
   bin/                          personal scripts, on PATH
