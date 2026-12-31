@@ -17,7 +17,7 @@ typeset -g prompt_glyph_error=$'\uea87'      # crossed circle
 typeset -g prompt_glyph_dir=$'\ue5fe'        # folder
 typeset -g prompt_glyph_cursor=$'\U000f17a9' # arrow turning down
 
-# Colours from the Ghostty palette in config/ghostty/config, so that orange or
+# Colours from the Ghostty palette this repo used to carry, so that orange or
 # red mean the same thing in the prompt as they do in everything else. The
 # badge text is the terminal background: white is the more obvious choice, but
 # it is unreadable on the lighter two of these four colours.

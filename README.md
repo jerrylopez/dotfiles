@@ -31,14 +31,14 @@ place, and applies the system defaults. It is idempotent — re-run it whenever.
 
 ```
 config/
-  aerospace/ ghostty/ vscode/   macOS GUI apps
+  vscode/                       VS Code settings and keybindings
   homebrew/                     Brewfile
   nvim/                         LazyVim; lazy-lock.json is committed
   shell/                        aliases, exports, functions
   zsh/                          zshrc and core zsh config
   bin/                          personal scripts, on PATH
   agents/skills/                submodule: github.com/jerrylopez/skills
-  git/ claude/ agents/ composer/ herdr/ warden/
+  git/ claude/ agents/ composer/
 script/                         bootstrap, install, update, defaults
 install.conf.yaml               every symlink
 ```
