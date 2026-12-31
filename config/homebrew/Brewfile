@@ -1,16 +1,14 @@
 cask_args appdir: '/Applications'
 
-tap 'jondot/tap'
-tap 'mutagen-io/mutagen'
-
 brew 'ack'
 brew 'cloudflared'
 brew 'coreutils'
+brew 'fzf'
 brew 'gcc'
 brew 'git'
 brew 'grc'
 brew 'gh'
-brew 'herdr'
+brew 'htop'
 brew 'imagemagick'
 brew 'jp2a'
 brew 'jq'
@@ -21,40 +19,47 @@ brew 'neovim'
 brew 'ripgrep'
 brew 'fd'
 brew 'lazygit'
-brew 'mutagen-io/mutagen/mutagen-beta'
+brew 'nmap'
 brew 'openssl'
-# PHP came from Homebrew rather than Herd even while Herd was installed, so
-# uninstalling it changed nothing here except that this is now the only source.
-brew 'php'
+brew 'php@8.6'
 brew 'composer'
 brew 'node'
 brew 'nodenv'
 brew 'readline'
-brew 'pv'
 brew 'roundup'
-brew 'spaceman-diff'
 brew 'tailscale'
-# Mutagen is what Warden syncs code with.
-brew 'wardenenv/warden/warden'
+brew 'tmux'
 brew 'wget'
-brew 'youtube-dl'
 brew 'zsh'
 brew 'zsh-completions'
 
 cask '1password'
-# The @latest cask tracks the latest release channel; the plain claude-code
-# cask tracks stable, and the two conflict, so only one can be listed.
-cask 'claude-code@latest'
+cask 'ardia'
+cask 'cleanshot'
+cask 'codex'
+cask 'discord'
 cask 'fantastical'
 # The patched build rather than the plain one, for the glyphs the zsh prompt
 # draws its badges out of. Same typeface, same metrics.
 cask 'font-fira-code-nerd-font'
-cask 'github'
-cask 'google-chrome'
+cask 'gcloud-cli'
 cask 'keepingyouawake'
+cask 'mimestream'
+cask 'monologue'
+cask 'omniwm'
+cask 'rar'
+cask 'raycast'
+cask 'rex-app'
 cask 'slack'
 cask 'tableplus'
-cask 'visual-studio-code'
-cask 'figma'
-cask 'phpstorm'
-cask 'postman'
+cask 'there'
+cask 'tuple'
+cask 'whatsapp'
+cask 'zoom'
+
+# mas is what installs the App Store apps below.
+brew 'mas'
+mas 'Things 3', id: 904280696
+mas 'Bear', id: 1091189122
+mas 'Reeder', id: 1529448980
+mas 'Xcode', id: 497799835
