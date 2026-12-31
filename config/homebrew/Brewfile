@@ -54,6 +54,7 @@ cask 'slack'
 cask 'tableplus'
 cask 'there'
 cask 'tuple'
+cask 'visual-studio-code'
 cask 'whatsapp'
 cask 'zoom'
 
