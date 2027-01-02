@@ -6,7 +6,10 @@
 
 - clean: ["~", "~/.cache"]
 
+- create: ["~/Code"]
+
 - link:
+    ~/Library/LaunchAgents/com.jerrylopez.amp.plist: config/launchd/com.jerrylopez.amp.plist
     ~/.gitconfig: config/git/gitconfig
     ~/.gitignore: config/git/gitignore
     ~/.zshrc: config/zsh/zshrc

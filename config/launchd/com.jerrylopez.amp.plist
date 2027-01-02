@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.jerrylopez.amp</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/zsh</string>
+        <string>-c</string>
+        <string>
+            export PATH="/opt/homebrew/bin:$PATH"
+            cd "$HOME" || exit 1
+            while amp runner dirs list --runner-id macbook &gt;/dev/null 2&gt;&amp;1; do sleep 10; done
+            exec amp --no-tui --runner-id macbook --share-network --no-serve-cwd --dir "$HOME/.dotfiles" --discover-dirs="$HOME/Code"
+        </string>
+    </array>
+    <key>KeepAlive</key>
+    <true/>
+</dict>
+</plist>
