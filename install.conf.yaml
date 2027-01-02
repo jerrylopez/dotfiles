@@ -11,15 +11,6 @@
     ~/.gitignore: config/git/gitignore
     ~/.zshrc: config/zsh/zshrc
     ~/.composer/composer.json: config/composer/composer.json
-    ~/.claude/settings.json: config/claude/settings.json
-    # The skills live in their own repo, checked out here as a submodule; the
-    # skills themselves sit one level down, in its skills/ directory.
-    ~/.claude/skills: config/agents/skills/skills
-    # ~/.agents does not exist on a fresh machine the way ~/.claude does, so
-    # this asks dotbot to make the parent directory first.
-    ~/.agents/skills:
-      path: config/agents/skills/skills
-      create: true
     ~/Library/Application Support/Code/User/settings.json: config/vscode/settings.json
     ~/Library/Application Support/Code/User/keybindings.json: config/vscode/keybindings.json
 
